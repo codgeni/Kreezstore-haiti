@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kreez Store | Urban Fashion Haïti</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+</head>
+
+<body class="bg-white text-neutral-900 font-sans antialiased">
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b">
+        <div class="max-w-7xl mx-auto px-4 h-16 flex justify-between items-center">
+            <h1 class="font-semibold text-lg uppercase">Kreez</h1>
+            <nav class="hidden md:flex gap-6 text-sm">
+                <a href="#nouveautes">Nouveautés</a>
+                <a href="#lookbook">Lookbook</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="relative h-[80vh] flex items-end">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b" class="absolute w-full h-full object-cover">
+        <div class="absolute inset-0 bg-black/60"></div>
+
+        <div class="relative text-white p-6 max-w-2xl">
+            <h2 class="text-4xl md:text-6xl font-bold mb-4">
+                Style urbain à Port-au-Prince
+            </h2>
+            <p class="mb-6">
+                Découvrez les meilleures tendances mode chez Kreez Store.
+            </p>
+            <a href="#nouveautes" class="bg-white text-black px-6 py-3 rounded-full">
+                Voir catalogue
+            </a>
+        </div>
+    </section>
+
+    <!-- PRODUITS -->
+    <section id="nouveautes" class="py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl mb-10">Produits populaires</h2>
+
+            <div class="grid md:grid-cols-4 gap-6">
+                
+                <div>
+                    <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7" class="rounded-xl mb-2">
+                    <h3>Hoodie</h3>
+                    <p>$45</p>
+                </div>
+
+                <div>
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea" class="rounded-xl mb-2">
+                    <h3>Veste</h3>
+                    <p>$85</p>
+                </div>
+
+                <div>
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" class="rounded-xl mb-2">
+                    <h3>T-shirt</h3>
+                    <p>$25</p>
+                </div>
+
+                <div>
+                    <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519" class="rounded-xl mb-2">
+                    <h3>Sneakers</h3>
+                    <p>$110</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- LOOKBOOK -->
+    <section id="lookbook" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl mb-10 text-center">Lookbook</h2>
+
+            <div class="grid md:grid-cols-3 gap-4">
+                <img src="https://images.unsplash.com/photo-1492288991661-058aa541ff43" class="rounded-xl">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f" class="rounded-xl">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b" class="rounded-xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <footer id="contact" class="bg-black text-white py-16 text-center">
+        <h2 class="text-2xl mb-4">Kreez Store</h2>
+        <p>Delmas 56, Port-au-Prince</p>
+        <p class="mb-6">+509 0000 0000</p>
+
+        <a href="https://wa.me/50900000000" class="bg-white text-black px-6 py-3 rounded-full">
+            WhatsApp
+        </a>
+    </footer>
+
+    <!-- WHATSAPP FLOAT -->
+    <a href="https://wa.me/50900000000"
+       class="fixed bottom-5 right-5 bg-black text-white w-14 h-14 flex items-center justify-center rounded-full shadow-lg">
+        <iconify-icon icon="solar:chat-round-line-linear" class="text-2xl"></iconify-icon>
+    </a>
+
+</body>
+</html>
